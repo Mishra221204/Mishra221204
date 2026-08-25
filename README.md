@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Shubham Mishra</h1>
 
 <h3 align="center">
-🚀 Frontend Developer | Full Stack Developer | BCA Student from India
+🚀 Frontend Developer | Web  Developer | BCA Student from India
 </h3>
 
 <p align="center">
