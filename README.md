@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Shubham Mishra</h1>
 
 <h3 align="center">
-🚀 Frontend Developer | React Enthusiast | BCA Student from India
+🚀 Frontend Developer | Full Stack Developer | BCA Student from India
 </h3>
 
 <p align="center">
@@ -101,7 +101,7 @@ https://github.com/Mishra221204/Shoping--Easy-Store-Project
 ## 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mishra221204&theme=tokyonight" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mishra221204theme=tokyonight" />
 </p>
 
 ---
